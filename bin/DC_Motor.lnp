@@ -1,0 +1,4 @@
+"..\bin\STARTUP.obj",
+"..\bin\main.obj" 
+TO "..\bin\DC_Motor" 
+PRINT(".\Listings\DC_Motor.m51") CODE( 0X0000-0X0FFF )
